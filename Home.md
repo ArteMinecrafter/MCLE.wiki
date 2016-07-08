@@ -1,3 +1,4 @@
-1. Complir MCLE
-2. Run program on cmd
-3. Enjoy
+1. Paste to MCLE minecraft-server.jar (Classic Server)
+2. Complir MCLE on javac (Java Developoment Kit)
+3. Run program on cmd
+4. Enjoy
